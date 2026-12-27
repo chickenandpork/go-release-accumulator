@@ -13,7 +13,7 @@ jobs:
       contents: write
       pull-requests: write
     steps:
-      - uses: googleapis/release-please@05c6a4f71022304d4edad24ea90c1c16324503d5 # v17.11.2
+      - uses: googleapis/release-please@709df69c70609f7125b44a868e6a0298f512f054 # v17.13.1
         # Settings -> Actions -> General -> Workflow Permissions
         # - select "Read repo contents", and
         # - enable "Allow Github Actions to create and approve pull requests"
